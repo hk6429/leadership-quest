@@ -29,7 +29,14 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         {children}
-        <script defer src="https://naicheng-counter.vercel.app/counter.js" data-site="leadership-quest"></script>
+        <img
+          src="https://visitor-badge.laobi.icu/badge?page_id=hk6429.leadership-quest"
+          alt="訪客人數"
+          loading="lazy"
+          style={{ position: "fixed", right: 14, bottom: 14, zIndex: 2147483000, borderRadius: 999, boxShadow: "0 2px 10px rgba(0,0,0,.35)" }}
+        />
+        <script dangerouslySetInnerHTML={{ __html: "window.goatcounter = {path: p => location.host + p}" }} />
+        <script data-goatcounter="https://hk6429.goatcounter.com/count" async src="//gc.zgo.at/count.js" />
       </body>
     </html>
   );
